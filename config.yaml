@@ -1,0 +1,20 @@
+{
+  "city": "",
+  "allowed_folders": ["D:/J.A.R.V.I.S"],
+  "apps": ["Chrome", "VS Code", "Spotify"],
+  "voice": "",
+  "speech_backend": "piper",
+  "microphone_device": null,
+  "wake_confidence": 0.55,
+  "abort_confidence": 0.50,
+  "listen_seconds": 8,
+  "follow_up_seconds": 6,
+  "session_idle_seconds": 180,
+  "task_nudges_per_day": 1,
+  "provider": "gemini",
+  "gemini_model": "gemini-3.1-flash-lite",
+  "gemini_daily_request_limit": 40,
+  "groq_daily_request_limit": 1000,
+  "groq_model": "openai/gpt-oss-20b",
+  "ollama_model": "qwen3:4b"
+}

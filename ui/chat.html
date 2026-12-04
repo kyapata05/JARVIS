@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JARVIS Chat</title>
+    <link rel="stylesheet" href="./chat.css">
+    <script src="./chat.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <span class="mark" aria-hidden="true">J</span>
+            <span>JARVIS</span>
+        </div>
+        <div class="toolbar">
+            <button id="mic" class="control" type="button" disabled><span class="dot"></span><span id="mic-label">Microphone</span></button>
+            <button id="voice" class="control" type="button" aria-pressed="true">Voice on</button>
+            <button id="new-chat" class="control secondary" type="button">New chat</button>
+            <a class="control secondary" href="/">Dashboard</a>
+        </div>
+    </header>
+    <main id="viewport">
+        <section id="launch-help" class="welcome" aria-labelledby="launch-title" hidden>
+            <h1 id="launch-title">Open JARVIS from the tray</h1>
+            <p>Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>J</kbd>, or right-click the JARVIS tray icon and select <strong>Open Chat Console</strong>.</p>
+        </section>
+        <section id="welcome" class="welcome" aria-labelledby="welcome-title">
+            <h1 id="welcome-title">What can I do for you?</h1>
+            <p>Type a question or a Windows command. I’ll show the results here.</p>
+            <div class="examples" aria-label="Try a command">
+                <button type="button" data-command="Search the web for the latest cricket scores">Find cricket scores <span aria-hidden="true">↗</span></button>
+                <button type="button" data-command="Open Chrome">Open Chrome <span aria-hidden="true">↗</span></button>
+                <button type="button" data-command="Find files for README">Find a file <span aria-hidden="true">↗</span></button>
+            </div>
+        </section>
+        <section id="messages" class="messages" role="log" aria-label="Conversation" aria-live="polite"></section>
+    </main>
+    <footer class="dock">
+        <form id="composer" aria-label="Send a command">
+            <label for="prompt" class="screen-reader">Message JARVIS</label>
+            <textarea id="prompt" rows="1" maxlength="4000" placeholder="Message JARVIS…" required></textarea>
+            <button id="send" type="submit">Send <span aria-hidden="true">↑</span></button>
+        </form>
+        <div class="statusline">
+            <span id="status" role="status">Voice uses your Windows audio output.</span>
+            <button id="stop-audio" class="link" type="button" hidden>Stop audio</button>
+        </div>
+    </footer>
+</body>
+</html>
